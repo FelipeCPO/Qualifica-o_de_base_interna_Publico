@@ -1,2 +1,3 @@
-# Qualifica-o_de_base_interna_Publico
-Programa busca dados de base interna, linkedin, crawlers em site e notícias para rankear melhores leads para contato
+# Qualificação de base interna (público)
+
+Programa que busca dados da base interna, LinkedIn, crawlers em sites e notícias para rankear os melhores leads para contato.
